@@ -1,0 +1,16 @@
+# 签名密钥绝对不要提交到 GitHub！
+*.keystore
+*.jks
+keystore.properties
+
+# 编译产物与临时文件
+*.apk
+*.aab
+build/
+out/
+.gradle/
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
